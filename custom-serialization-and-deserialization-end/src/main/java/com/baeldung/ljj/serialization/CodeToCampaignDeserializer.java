@@ -14,7 +14,7 @@ public class CodeToCampaignDeserializer extends StdDeserializer<Campaign> {
 
     @Override
     public Campaign deserialize(JsonParser p, DeserializationContext ctxt) throws JacksonException {
-        String code = p.getText();
+        String code = p.getString();
         return new Campaign(code, null, null);
     }
 }

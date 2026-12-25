@@ -2,7 +2,6 @@ package com.baeldung.ljj;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertNotSame;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -43,7 +42,7 @@ class JacksonUnitTest {
     }
 
     @Test
-    void whenUsingJsonPropertyWithReadOption_thenOmitEmptyField() {
+    void whenUsingJsonPropertyWithWriteOnlyAccess_thenOmitFieldDuringSerialization() {
         Campaign campaign = new Campaign("C01", "My Campaign", "Description of campaign 01");
         String json = objectMapper.writeValueAsString(campaign);
 
@@ -87,7 +86,7 @@ class JacksonUnitTest {
         PublicCampaign publicCampaign = objectMapper.readValue(json, PublicCampaign.class);
 
         assertEquals("My Public Campaign", publicCampaign.getName());
-        assertNotSame("PUC01", publicCampaign.getCode());
+        assertNull(publicCampaign.getCode());
     }
 
 }
