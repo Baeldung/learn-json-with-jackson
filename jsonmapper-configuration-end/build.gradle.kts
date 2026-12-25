@@ -17,8 +17,8 @@ version = "1.0.0"
 description = "jsonmapper-configuration-end"
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_25
-    targetCompatibility = JavaVersion.VERSION_25
+    sourceCompatibility = JavaVersion.VERSION_27
+    targetCompatibility = JavaVersion.VERSION_27
 }
 
 tasks.test {
