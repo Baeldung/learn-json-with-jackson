@@ -17,7 +17,7 @@ import tools.jackson.databind.json.JsonMapper;
 class JacksonUnitTest {
 
     @Test
-    void givenUnknownProperty_whenUsingDefaultMapper_thenFail() {
+    void givenUnknownProperty_whenMapperConfiguredToFailOnUnknown_thenFail() {
         JsonMapper mapper = JsonMapper.builder().enable(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES).build();
         String json = """
             {

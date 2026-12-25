@@ -18,7 +18,7 @@ class PolymorphicTypesUnitTest {
     private final static ObjectMapper objectMapper = new ObjectMapper();
 
     @Test
-    void givenTeamWithMixedWorkers_whenSerializing_thenJsonHasNoTypeInfo() throws Exception {
+    void givenTeamWithMixedWorkers_whenSerializing_thenSuccessSerialization() throws Exception {
         FullTimeWorker fullTimeWorker = new FullTimeWorker(1, "John Doe", 5000.0);
         FreelanceWorker freelanceWorker = new FreelanceWorker(2, "Jane Smith", 50.0);
 
