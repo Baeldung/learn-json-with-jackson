@@ -55,7 +55,7 @@ class JacksonUnitTest {
               "code" : "T1",
               "name" : "Task one",
               "description" : "This is Task one",
-              "dueDate" : [ 2050, 1, 1 ],
+              "dueDate" : "2050-01-01",
               "status" : "TO_DO",
               "campaign" : "C1"
             }
@@ -94,7 +94,7 @@ class JacksonUnitTest {
               "code" : "T1",
               "name" : "Task one",
               "description" : "This is Task one",
-              "dueDate" : [ 2050, 1, 1 ],
+              "dueDate" : "2050-01-01",
               "status" : "TO_DO",
               "campaign" : "C1"
             }
